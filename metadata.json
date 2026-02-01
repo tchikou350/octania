@@ -1,0 +1,7 @@
+{
+  "name": "Virtual State of Octania",
+  "description": "A gamified social networking platform for the Otaku community, featuring ranks, cities, events, and a unique currency system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
